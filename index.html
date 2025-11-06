@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="min-h-screen bg-[url('assets/backgroundImg.png')] bg-cover bg-center flex flex-col items-center">
+        <section class="flex flex-row gap-x-6 w-full items-start mt-10 pl-[375px]">
+            <img src="assets/logo.png" alt="Logo" class="w-[138] h-[35]" />
+            <img src="assets/logo2.png" alt="Logo" class="mt-2 w-[99px] h-[38px]" />
+        </section>
+        <section class="flex-1 flex flex-col items-center justify-center w-full">
+            <div class="bg-[rgba(17,52,70,0.53)] flex flex-col items-center justify-start rounded-2xl p-[54px] max-w-[909px] w-full h-full">
+                <h1 class="text-white mb-[0.4rem] font-medium text-[2.5rem] tracking-normal leading-[3.06rem]"
+                    style="font-family: 'Montserrat', sans-serif;">
+                    VIRTUAL ESCAPE
+                </h1>
+                <p class="text-gray-300 mb-[1.89rem] font-normal text-[1.5rem] tracking-[0.06rem] leading-[2.18rem]"
+                    style="font-family: 'Montserrat', sans-serif;">
+                    Enter your game code below to get started
+                </p>
+                <div class="relative w-[28.87rem] h-[3.125rem] mb-[1.21rem]">
+                    <input type="text" placeholder="Game code"
+                        class="bg-[#3A4E5A] text-white text-[1.125rem] font-normal font-montserrat w-full placeholder-white rounded-3xl border border-white leading-[1.62rem] py-3 pr-12 pl-[2.06rem] focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                    <img src="assets/questionMark.png" alt="Icon"
+                        class="absolute right-4 top-1/2 transform -translate-y-1/2 w-[1.56rem] h-[1.75rem]" />
+                </div>
+                <div class="flex flex-row w-[28.87rem] h-[3.625rem] mb-[0.75rem] space-x-[0.875rem]">
+                    <button class="flex-1 bg-[linear-gradient(180deg,#75838B_0%,#3B4246_100%)] 
+                            text-white rounded-full font-normal text-[1rem] tracking-[0rem]
+                            hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        style="font-family: 'Montserrat', sans-serif;">
+                        TEST CONNECTION
+                    </button>
+                    <button class="flex-1 bg-[linear-gradient(180deg,#F80705_0%,#7B1E1D_100%)] text-white rounded-full text-[1rem] 
+                            flex items-center justify-center gap-[13.6px]
+                            hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                        style="font-family: 'Montserrat', sans-serif;">
+                        LOG IN
+                        <img src="assets/fingerprint.png" alt="Fingerprint Icon" class="w-[1rem] h-[1rem]" />
+                    </button>
+                </div>
+                <div class="flex items-center justify-center gap-[0.625rem]">
+                    <img src="assets/tickMark.png" alt="Tick Mark Icon" class="w-[1.5rem] h-[1.5rem]" />
+                    <span class="text-[#6EFF46] text-[1.125rem]" style="font-family: 'Montserrat', sans-serif;">
+                        Connection successful
+                    </span>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

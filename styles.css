@@ -1,0 +1,176 @@
+.container {
+    display: grid;
+    grid-gap: 20px;
+    /* grid-template-columns: repeat(4, 1fr); */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-template-rows: 1fr;
+}
+
+.green {
+    grid-column: span 2;
+    grid-row: 1/3;
+    align-self: end;
+}
+
+/* Base Zone Styles */
+.zone {
+    cursor: pointer;
+    /* display: inline-block; */
+    text-align: center;
+    font-size: 10em;
+    border-radius: 4px;
+    border: 1px solid #bbb;
+    transition: all 0.3s linear;
+}
+
+.zone:hover {
+    -webkit-box-shadow: rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    -moz-box-shadow: rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    -o-box-shadow: rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+    box-shadow: rgba(0,0,0,0.8) 0px 5px 15px, inset rgba(0,0,0,0.15) 0px -10px 20px;
+}
+
+/* Green Background */
+.green {
+    background: #56B870; /* Old browsers */
+    background: -moz-linear-gradient(top, #56B870 0%, #a5c956 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#56B870), color-stop(100%,#a5c956));
+    background: -webkit-linear-gradient(top, #56B870 0%,#a5c956 100%);
+    background: -o-linear-gradient(top, #56B870 0%,#a5c956 100%);
+    background: -ms-linear-gradient(top, #56B870 0%,#a5c956 100%);
+    background: linear-gradient(top, #56B870 0%,#a5c956 100%);
+}
+
+/* Red Background */
+.red {
+    background: #C94E37;
+    background: -moz-linear-gradient(top, #C94E37 0%, #E74C3C 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#C94E37), color-stop(100%,#E74C3C));
+    background: -webkit-linear-gradient(top, #C94E37 0%,#E74C3C 100%);
+    background: -o-linear-gradient(top, #C94E37 0%,#E74C3C 100%);
+    background: -ms-linear-gradient(top, #C94E37 0%,#E74C3C 100%);
+    background: linear-gradient(top, #C94E37 0%,#E74C3C 100%);
+}
+
+/* Blue Background */
+.blue {
+    background: #2980B9;
+    background: -moz-linear-gradient(top, #2980B9 0%, #3498DB 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#2980B9), color-stop(100%,#3498DB));
+    background: -webkit-linear-gradient(top, #2980B9 0%,#3498DB 100%);
+    background: -o-linear-gradient(top, #2980B9 0%,#3498DB 100%);
+    background: -ms-linear-gradient(top, #2980B9 0%,#3498DB 100%);
+    background: linear-gradient(top, #2980B9 0%,#3498DB 100%);
+}
+
+/* Yellow Background */
+.yellow {
+    background: #F1C40F;
+    background: -moz-linear-gradient(top, #F1C40F 0%, #F39C12 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#F1C40F), color-stop(100%,#F39C12));
+    background: -webkit-linear-gradient(top, #F1C40F 0%,#F39C12 100%);
+    background: -o-linear-gradient(top, #F1C40F 0%,#F39C12 100%);
+    background: -ms-linear-gradient(top, #F1C40F 0%,#F39C12 100%);
+    background: linear-gradient(top, #F1C40F 0%,#F39C12 100%);
+}
+
+/* Purple Background */
+.purple {
+    background: #8E44AD;
+    background: -moz-linear-gradient(top, #8E44AD 0%, #9B59B6 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#8E44AD), color-stop(100%,#9B59B6));
+    background: -webkit-linear-gradient(top, #8E44AD 0%,#9B59B6 100%);
+    background: -o-linear-gradient(top, #8E44AD 0%,#9B59B6 100%);
+    background: -ms-linear-gradient(top, #8E44AD 0%,#9B59B6 100%);
+    background: linear-gradient(top, #8E44AD 0%,#9B59B6 100%);
+}
+
+/* Orange Background */
+.orange {
+    background: #E67E22;
+    background: -moz-linear-gradient(top, #E67E22 0%, #F39C12 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#E67E22), color-stop(100%,#F39C12));
+    background: -webkit-linear-gradient(top, #E67E22 0%,#F39C12 100%);
+    background: -o-linear-gradient(top, #E67E22 0%,#F39C12 100%);
+    background: -ms-linear-gradient(top, #E67E22 0%,#F39C12 100%);
+    background: linear-gradient(top, #E67E22 0%,#F39C12 100%);
+}
+
+/* Pink Background */
+.pink {
+    background: #EC7FA8;
+    background: -moz-linear-gradient(top, #EC7FA8 0%, #F48FB1 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#EC7FA8), color-stop(100%,#F48FB1));
+    background: -webkit-linear-gradient(top, #EC7FA8 0%,#F48FB1 100%);
+    background: -o-linear-gradient(top, #EC7FA8 0%,#F48FB1 100%);
+    background: -ms-linear-gradient(top, #EC7FA8 0%,#F48FB1 100%);
+    background: linear-gradient(top, #EC7FA8 0%,#F48FB1 100%);
+}
+
+/* Brown Background */
+.brown {
+    background: #8D6E63;
+    background: -moz-linear-gradient(top, #8D6E63 0%, #A1887F 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#8D6E63), color-stop(100%,#A1887F));
+    background: -webkit-linear-gradient(top, #8D6E63 0%,#A1887F 100%);
+    background: -o-linear-gradient(top, #8D6E63 0%,#A1887F 100%);
+    background: -ms-linear-gradient(top, #8D6E63 0%,#A1887F 100%);
+    background: linear-gradient(top, #8D6E63 0%,#A1887F 100%);
+}
+
+/* Cyan Background */
+.cyan {
+    background: #1ABC9C;
+    background: -moz-linear-gradient(top, #1ABC9C 0%, #16A085 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#1ABC9C), color-stop(100%,#16A085));
+    background: -webkit-linear-gradient(top, #1ABC9C 0%,#16A085 100%);
+    background: -o-linear-gradient(top, #1ABC9C 0%,#16A085 100%);
+    background: -ms-linear-gradient(top, #1ABC9C 0%,#16A085 100%);
+    background: linear-gradient(top, #1ABC9C 0%,#16A085 100%);
+}
+
+/* Lime Background */
+.lime {
+    background: #CDDC39;
+    background: -moz-linear-gradient(top, #CDDC39 0%, #8BC34A 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#CDDC39), color-stop(100%,#8BC34A));
+    background: -webkit-linear-gradient(top, #CDDC39 0%,#8BC34A 100%);
+    background: -o-linear-gradient(top, #CDDC39 0%,#8BC34A 100%);
+    background: -ms-linear-gradient(top, #CDDC39 0%,#8BC34A 100%);
+    background: linear-gradient(top, #CDDC39 0%,#8BC34A 100%);
+}
+
+/* Violet Background */
+.violet {
+    background: #673AB7;
+    background: -moz-linear-gradient(top, #673AB7 0%, #9C27B0 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#673AB7), color-stop(100%,#9C27B0));
+    background: -webkit-linear-gradient(top, #673AB7 0%,#9C27B0 100%);
+    background: -o-linear-gradient(top, #673AB7 0%,#9C27B0 100%);
+    background: -ms-linear-gradient(top, #673AB7 0%,#9C27B0 100%);
+    background: linear-gradient(top, #673AB7 0%,#9C27B0 100%);
+}
+
+/* Teal Background */
+.teal {
+    background: #009688;
+    background: -moz-linear-gradient(top, #009688 0%, #26A69A 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#009688), color-stop(100%,#26A69A));
+    background: -webkit-linear-gradient(top, #009688 0%,#26A69A 100%);
+    background: -o-linear-gradient(top, #009688 0%,#26A69A 100%);
+    background: -ms-linear-gradient(top, #009688 0%,#26A69A 100%);
+    background: linear-gradient(top, #009688 0%,#26A69A 100%);
+}
+
+/* Grid Layout
+body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+} */
